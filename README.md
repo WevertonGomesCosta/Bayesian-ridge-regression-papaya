@@ -1,5 +1,10 @@
 # Genomic Selection in Papaya with Bayesian Regression, GBLUP, and RR-BLUP
 
+[![R >= 4.4.0](https://img.shields.io/badge/R-4.4%2B-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
+[![workflowr](https://img.shields.io/badge/workflowr-1.7.2-2C7FB8)](https://github.com/workflowr/workflowr)
+[![Website](https://img.shields.io/badge/Website-Tutorial-2EA44F)](https://wevertongomescosta.github.io/Bayesian-ridge-regression-papaya/)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE.md)
+
 [English](#english) | [Português](#português)
 
 **Tutorial website:** <https://wevertongomescosta.github.io/Bayesian-ridge-regression-papaya/>
